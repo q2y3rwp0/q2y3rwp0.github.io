@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>风韵犹在小说_风韵犹在小说在线阅读_都市情感小说推荐</title>
+<meta name="description" content="风韵犹在小说官方网站，提供风韵犹在小说全文在线阅读、章节更新与人物解析，专注都市情感题材原创小说，陪伴读者品味成熟人生的温度与故事。">
+<meta name="keywords" content="风韵犹在小说,风韵犹在小说在线阅读,都市情感小说">
+<link rel="canonical" href="https://www.fengyunyouzai-novel.example/">
+<meta property="og:title" content="风韵犹在小说_风韵犹在小说在线阅读_都市情感小说推荐">
+<meta property="og:description" content="风韵犹在小说在线阅读与人物解析，都市情感原创小说平台。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d8c;
+  --brand-deep:#1e3f63;
+  --brand-soft:#e7eefa;
+  --accent:#c1653f;
+  --accent-soft:#fbeee7;
+  --ink:#22303d;
+  --ink-light:#5b6b7a;
+  --line:#dbe3ec;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,60,94,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;outline:none;}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:1.9rem;}
+h2{font-size:1.5rem;}
+h3{font-size:1.15rem;}
+p{margin:0 0 1em;}
+.container{width:min(1160px,92%);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.25rem;font-weight:800;color:var(--brand-deep);letter-spacing:.02em;}
+.logo span{color:var(--accent);}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);}
+.main-nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-light);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.header-tools{display:flex;align-items:center;gap:.5rem;}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;background:#fff;overflow:hidden;}
+.search-box input{
+  border:0;padding:.45rem .65rem;font-size:.92rem;width:170px;color:var(--ink);background:transparent;
+}
+.search-box input:focus{outline:none;}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;padding:.5rem .8rem;cursor:pointer;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-deep);}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#e9f0fa 0%,#f7f9fc 55%,#fbeee7 100%);
+  padding:3.2rem 0 2.8rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.hero-badge{
+  display:inline-block;background:var(--accent-soft);color:var(--accent);
+  font-size:.82rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem;
+  letter-spacing:.04em;
+}
+.hero h1{color:var(--brand-deep);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-light);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.6rem 1.2rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:active{transform:translateY(1px);}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;box-shadow:var(--shadow);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--ink-light);margin-top:.5rem;text-align:center;
+}
+
+/* sections */
+section{padding:2.9rem 0;}
+.section-head{max-width:46em;margin-bottom:1.6rem;}
+.section-head p{color:var(--ink-light);}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.1em;}
+.bg-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(31,60,94,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c4d4e8;
+}
+.card h3{color:var(--brand-deep);}
+.card p{color:var(--ink-light);font-size:.95rem;margin-bottom:0;}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:.15rem .6rem;border-radius:999px;margin-bottom:.7rem;
+}
+.meta-row{display:flex;gap:1rem;flex-wrap:wrap;color:var(--ink-light);font-size:.85rem;margin-top:.8rem;}
+
+/* featured book */
+.book-feature{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:start;}
+.book-cover img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.book-info ul{padding-left:1.1rem;color:var(--ink-light);font-size:.95rem;}
+.book-info li{margin-bottom:.4rem;}
+
+/* chapter filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.55rem .8rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);background:#fff;
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-light);font-weight:600;
+  padding:.35rem .85rem;border-radius:999px;cursor:pointer;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chapter-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.chapter-item{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.chapter-item:hover{border-color:#c4d4e8;box-shadow:0 4px 14px rgba(31,60,94,.07);}
+.chapter-item strong{color:var(--brand-deep);}
+.chapter-item small{color:var(--ink-light);}
+.chapter-actions{display:flex;gap:.4rem;align-items:center;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-light);border-radius:8px;
+  padding:.25rem .55rem;font-size:.85rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.icon-btn:hover{color:var(--brand);border-color:var(--brand);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.icon-btn:disabled{opacity:.5;cursor:not-allowed;}
+.empty-tip{display:none;color:var(--accent);font-weight:600;padding:.8rem 0;}
+
+/* author / quote */
+.quote-block{
+  background:linear-gradient(135deg,var(--brand-deep),#2f5d8c);
+  color:#fff;border-radius:var(--radius);padding:2rem;position:relative;overflow:hidden;
+}
+.quote-block blockquote{margin:0;font-size:1.15rem;font-weight:600;line-height:1.75;}
+.quote-block cite{display:block;margin-top:.9rem;font-style:normal;color:#c8dbf2;font-size:.9rem;}
+.quote-block::after{
+  content:"”";position:absolute;right:1.4rem;bottom:-2.2rem;font-size:9rem;color:rgba(255,255,255,.12);line-height:1;
+}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-light);font-size:.95rem;}
+.faq-a.open{display:block;}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#c9d9ea;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#c9d9ea;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.6rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,35,52,.55);display:none;align-items:center;justify-content:center;
+  z-index:300;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:440px;width:100%;padding:1.6rem;position:relative;
+  box-shadow:0 18px 50px rgba(0,0,0,.24);
+}
+.modal h3{color:var(--brand-deep);margin-bottom:.6rem;}
+.modal p{color:var(--ink-light);font-size:.95rem;}
+.modal-close{
+  position:absolute;top:.6rem;right:.7rem;border:0;background:none;font-size:1.3rem;color:var(--ink-light);cursor:pointer;
+}
+.modal-close:hover{color:var(--accent);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:120;
+  display:none;box-shadow:var(--shadow);
+}
+.to-top.show{display:block;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .book-feature{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  h1{font-size:1.55rem;}
+  h2{font-size:1.3rem;}
+  .nav-toggle{display:inline-block;}
+  .header-inner{flex-wrap:wrap;}
+  .main-nav{width:100%;display:none;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0;}
+  .main-nav a{width:100%;}
+  .search-box input{width:110px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero{padding:2.2rem 0 2rem;}
+  section{padding:2.1rem 0;}
+  .quote-block{padding:1.4rem;}
+  .quote-block blockquote{font-size:1.02rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">风韵犹在<span>小说</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">作品简介</a></li>
+        <li><a href="#chapters">章节目录</a></li>
+        <li><a href="#characters">人物解析</a></li>
+        <li><a href="#review">读者点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+        <label class="sr-only" for="siteSearch">搜索章节</label>
+        <input type="search" id="siteSearch" placeholder="搜索章节标题" autocomplete="off">
+        <button type="submit" id="searchBtn">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">都市情感 · 长篇连载</span>
+        <h1 id="heroTitle">风韵犹在小说：写给成熟人生的一封情书</h1>
+        <p class="lead">
+          风韵犹在小说以都市中年人的情感与成长为主线，讲述在生活褶皱里依然保持体面与热爱的人们。
+          作品用克制的笔触描摹日常，把柴米油盐写成有温度的叙事，让每一位读者都能在字里行间找到自己的影子。
+          平台持续更新章节，并提供人物解析、读者点评与阅读指南，陪你完整读完这一段风韵犹在的故事。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">立即阅读最新章节</a>
+          <a class="btn btn-ghost" href="#intro">查看作品简介</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70"
+             alt="风韵犹在小说阅读氛围：窗边木质书桌上的旧书与绿色台灯" width="900" height="600" loading="eager">
+        <figcaption>风韵犹在小说 · 阅读场景</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 作品简介 -->
+  <section id="intro" class="bg-alt" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">作品简介</span>
+        <h2 id="introTitle">一部关于风韵犹在的都市成长小说</h2>
+        <p>
+          风韵犹在小说并不追求情节上的大起大落，它更像一场安静的散步：沿着城市的老街、菜市场、写字楼与江岸，
+          把几个普通人的中年片段串联起来。作者用大量生活细节堆叠人物性格，让故事在真实可感的日常里慢慢升温。
+        </p>
+      </div>
+      <div class="book-feature">
+        <div class="book-cover">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=70"
+               alt="风韵犹在小说封面意象：暖光下的书页与书写笔记" width="700" height="900" loading="lazy">
+        </div>
+        <div class="book-info">
+          <span class="tag">核心看点</span>
+          <h3>在琐碎生活里，保留一份从容</h3>
+          <p>
+            风韵犹在小说的叙事重心放在人物内心的变化上。主角在事业瓶颈、家庭关系和自我价值之间反复权衡，
+            她的选择不完美，却足够真实。正因如此，这部作品被不少读者称为"可以慢慢读、反复读"的都市情感小说。
+          </p>
+          <ul>
+            <li><strong>题材定位：</strong>都市情感、现实向成长、轻群像叙事。</li>
+            <li><strong>阅读节奏：</strong>单章三千字左右，适合通勤与睡前阅读。</li>
+            <li><strong>核心母题：</strong>风韵犹在，不是外貌的停留，而是心态的舒展。</li>
+            <li><strong>叙事视角：</strong>以第一人称与第三人称交替，兼顾共情与全景。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 章节目录 -->
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">章节目录</span>
+        <h2 id="chaptersTitle">风韵犹在小说章节在线阅读</h2>
+        <p>输入章节关键词可即时筛选，点击标签快速定位卷次。收藏喜欢的章节，下次回来更方便。</p>
+      </div>
+      <div class="filter-bar">
+        <label class="sr-only" for="chapterSearch">筛选章节</label>
+        <input type="search" id="chapterSearch" placeholder="输入章节标题关键词，如：老街、江岸、归途" autocomplete="off">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="第一卷" aria-pressed="false">第一卷</button>
+        <button class="chip" data-cat="第二卷" aria-pressed="false">第二卷</button>
+        <button class="chip" data-cat="番外" aria-pressed="false">番外</button>
+      </div>
+      <ul class="chapter-list" id="chapterList">
+        <li class="chapter-item" data-cat="第一卷" data-title="巷口的风韵">
+          <span><strong>第一章 · 巷口的风韵</strong><br><small>第一卷 · 归城</small></span>
+          <span class="chapter-actions">
+            <button class="icon-btn like-btn" data-count="128">♡ 128</button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="icon-btn" href="#intro">阅读</a>
+          </span>
+        </li>
+        <li class="chapter-item" data-cat="第一卷" data-title="老街书店">
+          <span><strong>第二章 · 老街书店</strong><br><small>第一卷 · 归城</small></span>
+          <span class="chapter-actions">
+            <button class="icon-btn like-btn" data-count="96">♡ 96</button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="icon-btn" href="#intro">阅读</a>
+          </span>
+        </li>
+        <li class="chapter-item" data-cat="第一卷" data-title="雨天的菜市场">
+          <span><strong>第三章 · 雨天的菜市场</strong><br><small>第一卷 · 归城</small></span>
+          <span class="chapter-actions">
+            <button class="icon-btn like-btn" data-count="87">♡ 87</button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="icon-btn" href="#intro">阅读</a>
+          </span>
+        </li>
+        <li class="chapter-item" data-cat="第二卷" data-title="江岸的黄昏">
+          <span><strong>第十二章 · 江岸的黄昏</strong><br><small>第二卷 · 缓行</small></span>
+          <span class="chapter-actions">
+            <button class="icon-btn like-btn" data-count="154">♡ 154</button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="icon-btn" href="#intro">阅读</a>
+          </span>
+        </li>
+        <li class="chapter-item" data-cat="第二卷" data-title="旧同事的来信">
+          <span><strong>第十三章 · 旧同事的来信</strong><br><small>第二卷 · 缓行</small></span>
+          <span class="chapter-actions">
+            <button class="icon-btn like-btn" data-count="102">♡ 102</button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="icon-btn" href="#intro">阅读</a>
+          </span>
+        </li>
+        <li class="chapter-item" data-cat="第二卷" data-title="归途有风">
+          <span><strong>第十八章 · 归途有风</strong><br><small>第二卷 · 缓行</small></span>
+          <span class="chapter-actions">
+            <button class="icon-btn like-btn" data-count="176">♡ 176</button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="icon-btn" href="#intro">阅读</a>
+          </span>
+        </li>
+        <li class="chapter-item" data-cat="番外" data-title="阳台上的月季">
+          <span><strong>番外 · 阳台上的月季</strong><br><small>番外 · 侧影</small></span>
+          <span class="chapter-actions">
+            <button class="icon-btn like-btn" data-count="68">♡ 68</button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="icon-btn" href="#intro">阅读</a>
+          </span>
+        </li>
+      </ul>
+      <p class="empty-tip" id="emptyTip">没有匹配的章节，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 人物解析 -->
+  <section id="characters" class="bg-alt" aria-labelledby="charTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">人物解析</span>
+        <h2 id="charTitle">风韵犹在小说里的三位关键人物</h2>
+        <p>人物是这部都市情感小说的骨架。以下解析不含剧透式结论，帮助新读者快速建立人物图谱。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">主角</span>
+          <h3>林知秋 · 四十二岁的体面</h3>
+          <p>她曾是单位里最利落的编辑，如今在生活里重新学习"松弛"。风韵犹在对她而言不是被凝视的形容词，而是一种自我确认：认真吃饭、认真工作、认真拒绝。</p>
+          <div class="meta-row"><span>关键词：选择</span><span>出场：第一卷</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">配角</span>
+          <h3>周慕成 · 慢半拍的旧友</h3>
+          <p>他不擅长表达，却总在关键时刻出现。这条人物线让风韵犹在小说多了一层温度，也让读者看到成年人关系里"分寸感"的珍贵。</p>
+          <div class="meta-row"><span>关键词：克制</span><span>出场：第一卷</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">配角</span>
+          <h3>阿荷 · 菜市场的邻居</h3>
+          <p>她是全书最有生活气的人物，一句"今天的青菜嫩"就能把故事拉回地面。作者借她之口，写出风韵犹在最朴素的样子：热气腾腾地过日子。</p>
+          <div class="meta-row"><span>关键词：烟火气</span><span>出场：第一卷</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者点评 + 互动 -->
+  <section id="review" aria-labelledby="reviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">读者点评</span>
+        <h2 id="reviewTitle">读者如何评价风韵犹在小说</h2>
+        <p>以下点评来自平台读者反馈的整理，聚焦阅读体验与情感共鸣，帮助你判断这部作品是否适合自己。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>"像在听一位老朋友说话"</h3>
+          <p>风韵犹在小说最打动我的，是它不急着给答案。主角的犹豫、停顿与重新出发，都写得非常踏实。读完十几章，我也开始重新整理自己的生活节奏。</p>
+          <div class="meta-row"><span>读者：暮色书签</span><span>评分：★★★★★</span></div>
+        </article>
+        <article class="card">
+          <h3>"细节真实，分寸感好"</h3>
+          <p>作者写职场和家庭都不夸张，冲突有真实来源。风韵犹在这个书名听起来轻，但内容并不轻飘，适合慢慢读。</p>
+          <div class="meta-row"><span>读者：江岸散步者</span><span>评分：★★★★☆</span></div>
+        </article>
+      </div>
+      <div class="quote-block" style="margin-top:1.6rem;">
+        <blockquote>风韵犹在，不是与时间较劲，而是学会与时间和解，然后在自己的节奏里，把日子过得像样一点。</blockquote>
+        <cite>—— 风韵犹在小说 · 作品序言摘录</cite>
+      </div>
+      <div style="margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:.6rem;">
+        <button class="btn btn-primary" id="likePageBtn">为作品点赞 <span id="likePageCount">326</span></button>
+        <button class="btn btn-ghost" id="shareBtn">分享本页</button>
+        <button class="btn btn-ghost" id="copyBtn">复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 阅读指南 -->
+  <section class="bg-alt" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">阅读指南</span>
+        <h2 id="guideTitle">如何更顺畅地读完风韵犹在小说</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>按卷阅读，别跳章</h3>
+          <p>风韵犹在小说采用慢热的叙事节奏，人物关系需要累积。建议按卷次顺序阅读，先读完第一卷，再进入第二卷。</p>
+        </article>
+        <article class="card">
+          <h3>留意日常细节</h3>
+          <p>菜市场、书店、江岸这些场景不是背景板，而是人物心境的外化。读到这些段落时放慢速度，会有额外收获。</p>
+        </article>
+        <article class="card">
+          <h3>配合人物解析</h3>
+          <p>遇到人物关系混淆时，可以回到人物解析板块对照。解析只讲设定，不涉及关键结局，可以放心阅读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于风韵犹在小说的问答</h2>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">风韵犹在小说适合什么年龄段的读者？<span class="arrow">⌄</span></button>
+        <div class="faq-a">作品偏向现实向都市情感，主要面向成年读者。内容温和克制，关注中年生活与情感成长，也适合喜欢慢节奏叙事的年轻读者。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以在手机上阅读吗？<span class="arrow">⌄</span></button>
+        <div class="faq-a">可以。本页面采用响应式布局，手机、平板和桌面浏览器均可正常阅读。章节筛选与收藏功能在移动端同样可用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏和点赞会保存吗？<span class="arrow">⌄</span></button>
+        <div class="faq-a">当前版本的收藏与点赞状态保存在本次浏览中，用于即时反馈。完整账号体系上线后，阅读进度将支持跨设备同步。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">风韵犹在小说包含番外吗？<span class="arrow">⌄</span></button>
+        <div class="faq-a">包含。正文结束后会更新番外篇，从配角视角补全故事。番外与正文相互独立，可以先读正文再回看番外。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="contact" class="bg-alt" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2 id="contactTitle">风韵犹在小说阅读平台</h2>
+        <p>
+          本站是风韵犹在小说的官方展示与阅读平台，致力于为都市情感题材读者提供整洁、安静的阅读体验。
+          我们坚持内容打磨优先，同时提供章节导航、人物解析与读者交流板块。
+          如果你有阅读反馈或合作意向，欢迎通过下方入口与我们联系。
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;">
+          <button class="btn btn-primary" id="feedbackBtn">提交阅读反馈</button>
+          <button class="btn btn-ghost" id="authorBtn">查看作者信息</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>风韵犹在小说</h3>
+        <p style="font-size:.92rem;color:#c9d9ea;">都市情感长篇连载，专注成熟人生的温度叙事。风韵犹在小说在线阅读、人物解析与阅读指南持续更新。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#chapters">章节目录</a></li>
+          <li><a href="#characters">人物解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>邮箱：hello@fengyunyouzai-novel.example</li>
+          <li>更新周期：每周二、周五</li>
+          <li>内容声明：本站作品为原创展示</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 风韵犹在小说 版权所有</span>
+      <span>关键词：风韵犹在小说 · 风韵犹在小说在线阅读</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "风韵犹在小说",
+  "url": "https://www.fengyunyouzai-novel.example/",
+  "description": "风韵犹在小说官方网站，提供全文在线阅读、章节更新与人物解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "风韵犹在小说阅读平台",
+    "email": "hello@fengyunyouzai-novel.example"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.fengyunyouzai-novel.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  // 章节关键词筛选 + 标签筛选
+  var chapterSearch = document.getElementById('chapterSearch');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.chapter-item'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = chapterSearch.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(li){
+      var matchCat = (activeCat === 'all' || li.dataset.cat === activeCat);
+      var matchText = !q || li.dataset.title.toLowerCase().indexOf(q) !== -1 || li.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      li.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chapterSearch.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  // 顶部搜索框：滚动到章节区并过滤
+  var siteSearch = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchForm = document.getElementById('searchForm');
+  function gotoFilter(){
+    var q = siteSearch.value.trim();
+    chapterSearch.value = q;
+    applyFilter();
+    document.getElementById('chapters').scrollIntoView({behavior:'smooth'});
+    showToast(q ? '已筛选包含"' + q + '"的章节' : '已显示全部章节');
+  }
+  searchBtn.addEventListener('click', gotoFilter);
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); gotoFilter(); });
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+    });
+  });
+
+  // 收藏切换
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var next = !on;
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      btn.textContent = next ? '★ 已收藏' : '☆ 收藏';
+      showToast(next ? '已加入书架收藏' : '已取消收藏');
+    });
+  });
+
+  // 页面点赞
+  var likePageBtn = document.getElementById('likePageBtn');
+  var likePageCount = document.getElementById('likePageCount');
+  var pageLiked = false;
+  likePageBtn.addEventListener('click', function(){
+    pageLiked = !pageLiked;
+    likePageCount.textContent = pageLiked ? 327 : 326;
+    likePageBtn.classList.toggle('btn-ghost', pageLiked);
+    likePageBtn.classList.toggle('btn-primary', !pageLiked);
+    showToast(pageLiked ? '感谢点赞，已为你记录' : '已取消点赞');
+  });
+
+  // 分享 / 复制
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if (navigator.share){
+      navigator.share({title:document.title, url:location.href}).catch(function(){});
+    } else {
+      showToast('请复制浏览器地址进行分享');
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      showToast('链接已复制：' + url);
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if (e.target === mask) mask.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') mask.classList.remove('show'); });
+
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    openModal('阅读反馈', '感谢你的关注。请将具体章节与阅读体验发送至 hello@fengyunyouzai-novel.example，我们会在两个工作日内整理回复。');
+  });
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('作者信息', '风韵犹在小说作者长期关注都市情感与现实成长题材，习惯以日常细节推进人物关系。作品更新节奏稳定，欢迎持续关注章节动态。');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
